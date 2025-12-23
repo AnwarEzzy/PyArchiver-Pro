@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+
+# Database (Optionnel : on peut vouloir exclure la DB locale si elle contient des données de test)
+# Pour ce projet, on l'exclut pour ne pas pusher ses sauvegardes persos
+backups.db
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# App specific
+dest_root/
+source/
+backups/
